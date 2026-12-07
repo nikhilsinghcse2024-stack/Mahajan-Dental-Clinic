@@ -1,0 +1,6 @@
+{
+  "name": "Mahajan Multispeciality Dental & Facial Esthetic Center",
+  "description": "Calm, patient-first dental and facial esthetics clinic in Sadar Bazar, Agra Cantt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
